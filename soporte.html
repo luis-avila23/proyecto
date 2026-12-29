@@ -4,50 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MH Freedom Wiki</title>
-    <link rel="stylesheet" href="assets/css/proyecto.css">
+    <link rel="stylesheet" href="src/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
      <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
   />
 </head>
-<body>
-    <nav class="navbar">
-        <a href="index.html" target="_self" class="navbar-brand">
-            <img src="assets/image/MHF1-Logo.png" alt="logo">
+<body class="flex flex-col min-h-screen bg-white font-sans">
+    <nav class="bg-black text-teal-400 px-6 py-3 flex items-center justify-between gap-6 font-semibold text-sm tracking-wide w-full">
+        <a href="index.html" target="_self" class="shrink-0">
+            <img src="assets/image/MHF1-Logo.png" alt="logo" class="h-10 w-auto">
         </a>
-        <ul class="navbar-list">
-            <li><a href="index.html" class="nav-link">inicio</a></li>
-            <li><a href="locaciones.html" target="_self" class="nav-link">locaciones</a></li>
-            <li><a href="armas.html" target="_self" class="nav-link">armas</a></li>
-            <li><a href="armaduras.html" target="_self" class="nav-link">armaduras</a></li>
+
+        <ul class="flex flex-wrap items-center gap-8 uppercase whitespace-nowrap">
+            <li><a href="index.html" class="hover:text-green-500 transition">inicio</a></li>
+            <li><a href="locaciones.html" target="_self" class="hover:text-green-500 transition">locaciones</a></li>
+            <li><a href="armas.html" target="_self" class="hover:text-green-500 transition">armas</a></li>
+            <li><a href="armaduras.html" target="_self" class="hover:text-green-500 transition">armaduras</a></li>
         </ul>
     </nav>
 
-    <section class="container-2">
-        <div class="col pd-30">
-            <h1>El Soporte</h1>
-            <h2>Volvera en:</h2>
+    <section class="flex flex-col items-center justify-center py-12 px-6 text-center bg-white grow">
+        <div class="p-6">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-black leading-tight">El Soporte</h1>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-black mt-2">Volvera en:</h2>
         </div>
-        <div class="col pd-30">
-            <img src="assets/image/images (1).jpg" alt="image">
+        <div class="p-6 max-w-xl w-full">
+            <img src="assets/image/images (1).jpg" alt="image" class="w-full h-auto mx-auto shadow-md">
         </div>
     </section>
-    <footer class="footer-container">
-        <section class="footer-grid">
-            <div class="col">
-                <img src="assets/image/MHF1-Logo.png" alt="logo" class="logo-footer">
-                <p>Ayuda + Guia + Comienzo mas Chill +
+
+    <footer class="bg-[#2ca8a0] text-white px-8 py-6">
+        <section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+            <div class="max-w-xs">
+                <img src="assets/image/MHF1-Logo.png" alt="logo" class="h-20 w-auto mb-3">
+                <p class="text-sm leading-relaxed font-medium">
+                    Ayuda + Guia + Comienzo mas Chill +
                     Intentar ayudar de mejor manera a nuevos jugadores
                 </p>
             </div>
-            <div class="col">
-                <h2>Soporte</h2>
-                <ul>
-                    <li><a href="terminos.html" target="_self"><i class="fa-solid fa-check"></i>Terminos y condiciónes</a></li>
-                    <li><a href="politica_privacidad.html" target="_self"><i class="fa-solid fa-check"></i>Politica de privacidad</a></li>
-                    <li><a href="soporte.html" target="_self"><i class="fa-solid fa-check"></i>Soporte</a></li>
-                    <li><a href="recomendaciones.html" target="_self"><i class="fa-solid fa-check"></i>Recomendaciones</a></li>
+
+            <div>
+                <h2 class="text-xl font-bold mb-2">Soporte</h2>
+                <ul class="space-y-1.5 text-sm font-medium">
+                    <li>
+                        <a href="terminos.html" target="_self" class="flex items-center gap-2">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Terminos y condiciónes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="politica_privacidad.html" target="_self" class="flex items-center gap-2">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Politica de privacidad</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="soporte.html" target="_self" class="flex items-center gap-2">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Soporte</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="recomendaciones.html" target="_self" class="flex items-center gap-2">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Recomendaciones</span>
+                        </a>
+                    </li>
                 </ul>
             </div>
         </section>
